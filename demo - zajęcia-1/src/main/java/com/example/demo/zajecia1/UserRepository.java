@@ -1,8 +1,6 @@
-package com.example.demo;
+package com.example.demo.zajecia1;
 
-import org.springframework.stereotype.Repository;
-
-@Repository
+//@Repository
 public class UserRepository {
 //    public String getName(){
 //        return "ŁKS";

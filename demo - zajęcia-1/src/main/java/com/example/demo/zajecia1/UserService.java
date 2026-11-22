@@ -1,8 +1,6 @@
-package com.example.demo;
+package com.example.demo.zajecia1;
 
-import org.springframework.stereotype.Service;
-
-@Service
+//@Service
 public class UserService {
     private final UserRepository userRepository;
 
