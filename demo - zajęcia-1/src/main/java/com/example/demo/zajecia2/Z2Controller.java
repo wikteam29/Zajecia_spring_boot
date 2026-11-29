@@ -33,6 +33,11 @@ public class Z2Controller {
         return z2Service.usun(id);
     }
 
+    @PutMapping("/{id}")
+    public Z2 zmienPoId(@PathVariable Long id, @RequestBody Z2 nowy){
+        return z2Service.zmienPoId(id, nowy);
+    }
+
     //DLA CREATE @RequestBody
     //DLA READ @PathVariable JAK PO ID @RequestParam JAK PO CZYM INNYM A NIC JAK WSZYSTKIE
     //DLA UPDATE @PathVariable I @RequestBody

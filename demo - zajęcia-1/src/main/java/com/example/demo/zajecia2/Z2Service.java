@@ -30,4 +30,13 @@ public class Z2Service {
         z2Repository.deleteById(id);
         return "Usunięto użytkownika " + uzyt.getName();
     }
+
+    public Z2 zmienPoId(Long id, Z2 nowy){
+        Z2 stary = z2Repository.findById(id).orElseThrow();
+
+        stary.setName(nowy.getName());
+        stary.setLastname(nowy.getLastname());
+
+        return z2Repository.save(stary);
+    }
 }
