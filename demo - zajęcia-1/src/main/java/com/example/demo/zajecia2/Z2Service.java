@@ -1,10 +1,8 @@
 package com.example.demo.zajecia2;
 
-import org.springframework.stereotype.Service;
-
 import java.util.List;
 
-@Service
+//@Service
 public class Z2Service {
     private final Z2Repository z2Repository;
 
